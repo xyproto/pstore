@@ -6,11 +6,11 @@ require (
 	github.com/codegangsta/negroni v1.0.0
 	github.com/go-martini/martini v0.0.0-20170121215854-22fa46961aab
 	github.com/xyproto/cookie/v2 v2.2.7
-	github.com/xyproto/env/v2 v2.5.6
+	github.com/xyproto/env/v2 v2.6.0
 	github.com/xyproto/pinterface/v2 v2.1.2
 	github.com/xyproto/simplehstore v1.9.0
 	github.com/zenazn/goji v1.0.1
-	golang.org/x/crypto v0.57.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
